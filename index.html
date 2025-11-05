@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registration Form</title>
+</head>
+
+<body bgcolor="#f5f5f5">
+
+    <h2 align="center">Registration Form</h2>
+
+    <form action="./welcome.html">
+        <table border="1" align="center" cellpadding="8" cellspacing="0" bgcolor="#f2ffe5">
+
+            <tr>
+                <td>Enter your first name</td>
+                <td><input type="text" name="firstname" placeholder="Enter your first name" required></td>
+            </tr>
+
+            <tr>
+                <td>Enter your last name</td>
+                <td><input type="text" name="lastname" placeholder="Enter your last name" required></td>
+            </tr>
+
+            <tr>
+                <td>Enter your password</td>
+                <td><input type="password" name="password" placeholder="Enter your password" required></td>
+            </tr>
+
+            <tr>
+                <td>ReEnter your password</td>
+                <td><input type="password" name="repassword" placeholder="Re-enter your password" required></td>
+            </tr>
+
+            <tr>
+                <td>Enter your email</td>
+                <td><input type="email" name="email" placeholder="Enter your email" required></td>
+            </tr>
+
+            <tr>
+                <td>Enter your mobile</td>
+                <td><input type="number" name="mobile" placeholder="Enter your mobile number" required></td>
+            </tr>
+
+            <tr>
+                <td>Enter your address</td>
+                <td><textarea name="address" rows="3" cols="30" placeholder="Enter your full address" required></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Select your gender</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Select your hobbies</td>
+                <td>
+                    <input type="checkbox" id="hobby1" name="hobby1" value="hobby1">
+                    <label for="hobby1">Hobby 1</label>
+
+                    <input type="checkbox" id="hobby2" name="hobby2" value="hobby2">
+                    <label for="hobby2">Hobby 2</label>
+
+                    <input type="checkbox" id="hobby3" name="hobby3" value="hobby3">
+                    <label for="hobby3">Hobby 3</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Select your DOB</td>
+                <td><input type="date" name="dob" required></td>
+            </tr>
+
+            <tr>
+                <td>Select your Country</td>
+                <td>
+                    <select name="country" required>
+                        <option value="" disabled selected>Select your country</option>
+                        <option>Pakistan</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                        <option>Canada</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Upload your pic</td>
+                <td><input type="file" name="pic" required></td>
+            </tr>
+
+            <tr>
+                <td align="right">
+                    <input type="submit" value="Save My Data">
+                </td>
+                <td>
+                    <input type="reset" value="Reset Data">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+
+</html>
